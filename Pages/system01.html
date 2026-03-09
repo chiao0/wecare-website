@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>wecare｜系統介面展示與影片（B12）</title>
+  <link rel="stylesheet" href="../Assets/CSS/style.css" />
+  <script defer src="../Assets/JS/main.js"></script>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../index.html" aria-label="回首頁">
+        <span class="brand-mark" aria-hidden="true">w</span>
+        <span class="brand-text">
+          <span class="brand-title">wecare</span>
+          <span class="brand-sub">攜手科技 守護健康｜B12</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="開啟選單" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" data-nav>
+        <a class="nav-link" href="../index.html">專題簡介</a>
+        <a class="nav-link" href="team.html">組員資料</a>
+
+        <div class="nav-dropdown open" data-dropdown>
+          <button class="nav-link nav-dropbtn is-active" type="button" aria-haspopup="true" aria-expanded="true" data-dropdown-btn>
+            專題系統畫面展示與說明
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+          <div class="nav-dropmenu" role="menu" aria-label="系統頁面">
+            <a role="menuitem" class="nav-dropitem" href="system01.html">系統介面展示與影片</a>
+            <a role="menuitem" class="nav-dropitem" href="system02.html">食物辨識功能</a>
+            <a role="menuitem" class="nav-dropitem" href="system03.html">AI 營養師功能</a>
+          </div>
+        </div>
+
+        <a class="nav-link nav-cta" href="system02.html">看食物辨識</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>系統介面展示</h2>
+        </div>
+
+        <div class="carousel reveal" data-carousel>
+          <div class="carousel-top">
+            <h3 class="carousel-title">wecare App UI</h3>
+            <div class="carousel-meta" data-carousel-caption>載入中…</div>
+          </div>
+
+          <div class="carousel-stage">
+            <img data-carousel-img src="../Assets/Image/ui/slide01.jpg" alt="wecare 系統介面 1">
+          </div>
+
+          <div class="carousel-controls">
+            <button class="iconbtn" type="button" data-carousel-prev>← 上一張</button>
+            <button class="iconbtn" type="button" data-carousel-next>下一張 →</button>
+            <button class="iconbtn" type="button" data-carousel-play data-playing="1">暫停</button>
+            <span class="progress">提示：也可用鍵盤 ← / →</span>
+          </div>
+        </div>
+        <br>
+
+        <div class="section-head reveal" style="margin-top:22px;">
+          <h2 id="analytics">介面設計理念與使用流程</h2>
+          <p class="muted">
+            wecare 的介面設計以「降低紀錄負擔、提高理解速度」為核心。
+            使用者每天只需要打開 App，即可在首頁快速掌握最新的健康狀況，並透過清楚的分類與圖示，完成血糖、血壓、體重、飲食與支出的紀錄。
+            我們刻意將操作流程簡化，避免功能過度堆疊，讓不同年齡層與科技熟悉度的使用者，都能快速上手並持續使用。
+          </p>
+        </div>
+
+        <br>
+
+        <div class="section-head reveal" style="margin-top:22px;">
+          <h2 id="analytics">系統畫面重點</h2>
+          <p class="muted">
+            wecare 以整合健康數據、AI 飲食分析、AI 營養師、視覺化與警訊、提醒與動機機制為核心，
+            對應使用者「容易忘記、覺得麻煩、看不懂數據」的痛點。
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="feature-card reveal">
+            <h3>健康紀錄＋圖表</h3>
+            <p>整合血糖、血壓、體重、飲食與支出紀錄，
+              並以趨勢圖呈現長期變化，
+              搭配異常數值標示與分析說明，
+              幫助使用者「看懂數據，而不是只看到數字」。</p>
+          </article>
+          <article class="feature-card reveal" id="mission">
+            <h3>提醒＋任務簽到</h3>
+            <p>透過每日簽到與健康任務，
+              將健康管理轉化為有節奏、有回饋的日常習慣，
+              有效解決使用者容易忘記與缺乏動機的問題。</p>
+          </article>
+          <article class="feature-card reveal">
+            <h3>AI 功能導覽</h3>
+            <p>AI 食物辨識與 AI 營養師是 wecare 的兩大核心功能，
+              負責降低紀錄門檻並提供個人化建議，
+              後續頁面將透過實際操作影片與流程說明進行展示。</p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© B12 wecare｜系統介面展示</p>
+    </div>
+  </footer>
+</body>
+</html>

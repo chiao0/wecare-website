@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>wecare｜AI 營養師功能（B12）</title>
+  <link rel="stylesheet" href="../Assets/CSS/style.css" />
+  <script defer src="../Assets/JS/main.js"></script>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../index.html" aria-label="回首頁">
+        <span class="brand-mark" aria-hidden="true">w</span>
+        <span class="brand-text">
+          <span class="brand-title">wecare</span>
+          <span class="brand-sub">攜手科技 守護健康｜B12</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="開啟選單" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" data-nav>
+        <a class="nav-link" href="../index.html">專題簡介</a>
+        <a class="nav-link" href="team.html">組員資料</a>
+
+        <div class="nav-dropdown" data-dropdown>
+          <button class="nav-link nav-dropbtn is-active" type="button" aria-haspopup="true" aria-expanded="false" data-dropdown-btn>
+            專題系統畫面展示與說明
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+          <div class="nav-dropmenu" role="menu" aria-label="系統頁面">
+            <a role="menuitem" class="nav-dropitem" href="system01.html">系統介面展示與影片</a>
+            <a role="menuitem" class="nav-dropitem" href="system02.html">食物辨識功能</a>
+            <a role="menuitem" class="nav-dropitem" href="system03.html">AI 營養師功能</a>
+          </div>
+        </div>
+
+        <a class="nav-link nav-cta" href="system01.html">回介面輪播</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>AI 營養師功能</h2>
+          <p class="muted">
+            目的：依使用者年齡/性別/身高/體重與飲食紀錄，估算每日營養需求並給出可執行、生活化的建議與對話回饋。
+          </p>
+        </div>
+
+        <div class="video-grid">
+          <div class="video-card reveal">
+            <div class="shorts-embed">
+              <iframe
+                src="https://www.youtube.com/embed/eiDBh3MUN4o?si=9F4aIEqyRHE4GRbh"
+                title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+              </iframe>
+            </div>
+            
+          </div>
+
+          <div class="video-card reveal">
+            <div class="pad">
+              <h3>AI 營養師如何產生建議？</h3>
+              <p>AI 營養師並非單次問答機器人，而是根據使用者的長期資料進行分析與回饋。
+                系統會綜合使用者的基本資料、近期健康數據與飲食紀錄，
+                將結果轉換為結構化資訊後，再交由 AI 模型產生個人化且可執行的建議。
+              </p>
+
+              <h3>互動設計重點</h3>
+              <ul class="bullets">
+                <li>扮演「互動夥伴」：即時回饋與鼓勵，提升參與度</li>
+                <li>建議可生活化：例如替換飲品、份量調整、外食選擇</li>
+                <li>控管風險：避免醫療診斷式措辭，維持一致與可信度</li>
+                <li>快捷按鈕：我們幫使用者想好了常見問題，不熟悉3C或不方便打字的人也能輕鬆使用</li>
+              </ul>
+
+              <h3>資安設計</h3>
+              <p>本系統透過 OpenRouter API 串接大型語言模型，
+                並搭配 SHA-256 驗證、Firebase App Check 與 Cloud Run 架構，
+                確保 AI 建議流程安全，並維持建議內容的一致性與可信度。
+              </p>
+              
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© B12 wecare｜AI 營養師功能</p>
+    </div>
+  </footer>
+</body>
+</html>

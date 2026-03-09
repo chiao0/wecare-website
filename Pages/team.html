@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>wecare｜組員資料（B12）</title>
+  <link rel="stylesheet" href="../Assets/CSS/style.css" />
+  <script defer src="../Assets/JS/main.js"></script>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../index.html" aria-label="回首頁">
+        <span class="brand-mark" aria-hidden="true">w</span>
+        <span class="brand-text">
+          <span class="brand-title">wecare</span>
+          <span class="brand-sub">攜手科技 守護健康｜B12</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="開啟選單" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" data-nav>
+        <a class="nav-link" href="../index.html">專題簡介</a>
+        <a class="nav-link is-active" href="team.html">組員資料</a>
+
+        <div class="nav-dropdown" data-dropdown>
+          <button class="nav-link nav-dropbtn" type="button" aria-haspopup="true" aria-expanded="false" data-dropdown-btn>
+            專題系統畫面展示與說明
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+          <div class="nav-dropmenu" role="menu" aria-label="系統頁面">
+            <a role="menuitem" class="nav-dropitem" href="system01.html">系統介面展示與影片</a>
+            <a role="menuitem" class="nav-dropitem" href="system02.html">食物辨識功能</a>
+            <a role="menuitem" class="nav-dropitem" href="system03.html">AI 營養師功能</a>
+          </div>
+        </div>
+
+        <a class="nav-link nav-cta" href="system01.html">開始看Demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>組員資料</h2>
+          
+        </div>
+
+        <div class="team-grid">
+          <!-- 1 -->
+          <article class="member reveal">
+            <div class="head">
+              <img class="avatar" src="../Assets/Image/team/member01.jpg" alt="組員照片：何明睿" />
+              <div class="meta">
+                <b>何明睿</b>
+                <span>資管四甲｜學號：11144116</span>
+                <p class="tagline">自我介紹：我負責的工作第一個是飲食紀錄功能，當中有手動飲食紀錄與AI 食物圖片熱量估算的開發；第二個是將後端託管於 Cloud Run 並整合 Secret Manager 與 IAM 權限控管。</p>
+              </div>
+            </div>
+            <div class="body">
+              <b>專題參與心得：</b>
+              <p>這次專題對我來說是一次不簡單的挑戰，特別是首次將後端架設到 Cloud Run 環境。過程中遇到不少瓶頸，尤其是 Eventarc 觸發條件與 IAM 權限配置，為了確保系統安全串接，我深入研究官方文件並反覆除錯，這讓我深刻理解雲端架構與資安的重要性。
+                非常感謝組員們大三起便投入規劃，大家互相支援才讓構想成真。最後也感謝老師的悉心指導，讓我們在系統架構與報告上更加完善，並最終榮獲專題競賽第二名的肯定！</p>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="member reveal">
+            <div class="head">
+              <img class="avatar" src="../Assets/Image/team/member02.jpg" alt="組員照片：邱巧巧" />
+              <div class="meta">
+                <b>邱巧巧</b>
+                <span>資管四甲｜學號：11144120</span>
+                <p class="tagline">自我介紹：我在專題中擔任組長，主要負責整體規劃、進度控管、系統整合、文件撰寫，還有AI營養師的開發。</p>
+              </div>
+            </div>
+            <div class="body">
+              <b>專題參與心得：</b>
+              <p>在本次專題中，我覺得最大的挑戰在於系統整合與專案規劃，由於多項技術需同時開發與測試，經常出現資料串接錯誤與功能衝突，我必須透過反覆除錯與拆解流程，逐步找出問題並修正，同時也需要在有限的時程下協調團隊進度與分工，兼顧溝通效率與系統品質並不容易。這段過程雖然壓力很大，卻讓我在技術、管理與思考上都有明顯成長，最終能在專題競賽中獲得第二名，努力有了回報，讓我感到相當開心，也感謝組員這段時間的幫忙，大家辛苦了。
+                
+              </p>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="member reveal">
+            <div class="head">
+              <img class="avatar" src="../Assets/Image/team/member03.jpg" alt="組員照片：周佩穎" />
+              <div class="meta">
+                <b>周佩穎</b>
+                <span>資管四甲｜學號：11144121</span>
+                <p class="tagline">自我介紹：我在專案前期負責使用者問卷與商業分析，中後期參與登入註冊、第三方登入與社交任務功能開發，與簡報製作。</p>
+              </div>
+            </div>
+            <div class="body">
+              <b>專題參與心得：</b>
+              <p>這是我第一次完整參與 App 開發專案，從前期需求分析、功能規劃到實際實作，讓我更清楚理解一個系統從構想到落地的流程。開發過程，對我而言具有挑戰性，需要反覆確認使用者體驗與系統邏輯。同時，我也學習如何將技術成果轉化為清楚易懂的簡報內容。這次參賽經驗結合了大學四年所學，過程中並非一帆風順，再此感謝所有組員的投入和付出！</p>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="member reveal">
+            <div class="head">
+              <img class="avatar" src="../Assets/Image/team/member04.jpg" alt="組員照片：林吟珊" />
+              <div class="meta">
+                <b>林吟珊</b>
+                <span>資管四甲｜學號：11144122</span>
+                <p class="tagline">自我介紹：本次專題中負責記帳功能的設計與實作，文件撰寫，並在比賽時負責報告。</p>
+              </div>
+            </div>
+            <div class="body">
+              <b>專題參與心得：</b>
+              <p>這次的專題對我來說是個全新的挑戰，由於以前都沒有開發手機app 的經驗，因此在實作上花費了不少功夫去學習。而過程中需要持續的與組員溝通協調並交換意見，也讓更多的想法與創意有了不一樣的碰撞，都是在這次專題中能夠有所收穫的部分。
+                最後當然要感謝所有組員與自己的努力，讓我們的專題獲得好成績，沒有留下遺憾。</p>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article class="member reveal">
+            <div class="head">
+              <img class="avatar" src="../Assets/Image/team/member05.jpg" alt="組員照片：陳筱莓" />
+              <div class="meta">
+                <b>陳筱莓</b>
+                <span>資管四甲｜學號：11144123</span>
+                <p class="tagline">自我介紹：主要負責 UI/UX 設計、健康紀錄功能以及 Firebase 串接，從使用者訪談、介面規劃到資料庫整合，後續也擔任講者之一介紹專題內容。</p>
+              </div>
+            </div>
+            <div class="body">
+              <b>專題參與心得：</b>
+              <p>不論是從使用者訪談、介面規劃到資料庫整合，每個環節都讓我更理解技術是為了解決真實問題。這次經驗讓我體會到，開發不只是寫程式，更重要的是站在使用者角度思考，關注他們真正在意的問題，讓技術發揮實際價值。</p>
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article class="member reveal">
+            <div class="head">
+              <img class="avatar" src="../Assets/Image/team/member06.jpg" alt="組員照片：彭新祐" />
+              <div class="meta">
+                <b>彭新祐</b>
+                <span>資管四甲｜學號：11144133</span>
+                <p class="tagline">自我介紹：負責設計視覺化圖表分析和繪製資料流程圖。</p>
+              </div>
+            </div>
+            <div class="body">
+              <b>專題參與心得：</b>
+              <p>在本次專題中，我們進行了許多新的嘗試。為了達到更佳的呈現效果，即便決定採用過去未曾使用過的 Dart 語言作為開發主體，也並未感到太大的負擔。
+                我體會到，在這個時代，學習一項新技術的成本正逐漸降低。透過 AI 輔助工具，我們能在短時間內驗證想法、看到成效。技術門檻的下降，讓我們能將更多時間投入於核心問題的討論，並與組員反覆打磨專案的細節。
+                最後，衷心感謝所有組員的共同努力與學校提供的機會，讓此次專題得以圓滿完成。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© B12 wecare｜組員資料</p>
+    </div>
+  </footer>
+</body>
+</html>

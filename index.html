@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>wecare｜攜手科技 守護健康（B12）</title>
+  <link rel="stylesheet" href="Assets/CSS/style.css" />
+  <script defer src="Assets/JS/main.js"></script>
+</head>
+
+<body>
+  <!-- Top Nav -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html" aria-label="回首頁">
+        <span class="brand-mark" aria-hidden="true">w</span>
+        <span class="brand-text">
+          <span class="brand-title">wecare</span>
+          <span class="brand-sub">攜手科技 守護健康｜B12</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="開啟選單" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" data-nav>
+        <a class="nav-link is-active" href="index.html">專題簡介</a>
+        <a class="nav-link" href="Pages/team.html">組員資料</a>
+
+        <div class="nav-dropdown" data-dropdown>
+          <button class="nav-link nav-dropbtn" type="button" aria-haspopup="true" aria-expanded="false" data-dropdown-btn>
+            專題系統畫面展示與說明
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+
+          <div class="nav-dropmenu" role="menu" aria-label="系統頁面">
+            <a role="menuitem" class="nav-dropitem" href="Pages/system01.html">系統介面展示與影片</a>
+            <a role="menuitem" class="nav-dropitem" href="Pages/system02.html">食物辨識功能</a>
+            <a role="menuitem" class="nav-dropitem" href="Pages/system03.html">AI 營養師功能</a>
+          </div>
+        </div>
+
+        <a class="nav-link nav-cta" href="Pages/system01.html">開始看系統展示</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <p class="kicker">智慧健康管理系統</p>
+          <h1>wecare把健康管理變成一件<br/>更容易、也更願意持續的事。</h1>
+          <p class="lead">
+            wecare 整合血糖／血壓／體重／飲食與支出記錄，搭配食物影像辨識、AI 營養師建議、
+            視覺化趨勢與警訊提醒，協助使用者建立長期紀錄習慣，提升自我管理能力。
+          </p>
+
+          <div class="mini-stats">
+            <div class="mini-stat card-lite">
+              <div class="mini-num">AI</div>
+              <div class="mini-label">食物辨識＋營養建議</div>
+            </div>
+            <div class="mini-stat card-lite">
+              <div class="mini-num">整合</div>
+              <div class="mini-label">健康＋記帳一站式</div>
+            </div>
+            <div class="mini-stat card-lite">
+              <div class="mini-num">提醒</div>
+              <div class="mini-label">警訊與動機機制</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card reveal">
+          <div class="card">
+            <div class="card-header">
+              <h2 class="card-title">專題快速導覽</h2>
+            </div>
+            <div class="card-content">
+              <ol class="steps">
+                <li>
+                  <span class="pill">01</span>
+                  <div>
+                    <b>食物拍照辨識</b>
+                    <p>拍照→辨識餐點→估算熱量，降低紀錄門檻。</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="pill">02</span>
+                  <div>
+                    <b>AI 營養師互動</b>
+                    <p>根據個人資料與飲食紀錄，提供生活化、可執行的建議。</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="pill">03</span>
+                  <div>
+                    <b>簽到任務＋創新健康紀錄與記帳整合</b>
+                    <p>為健康管理提升趣味與實用度。</p>
+                  </div>
+                </li>
+              </ol>
+              <a class="btn btn-primary w-full" href="Pages/system01.html">前往系統展示</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- i. 專題緣起 -->
+    <section id="intro" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>專題緣起</h2>
+          <p class="muted">
+            現代人生活步調加快、作息不規律，慢性病族群增加；但許多健康App偏向「冰冷記錄」，
+            缺少動機、互動回饋與情境式建議，導致難以長期維持。wecare 希望做出一個更像「健康夥伴」的系統，
+            幫助使用者把健康管理融入日常。 
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="feature-card reveal">
+            <h3>痛點 1：紀錄麻煩</h3>
+            <p>手動輸入多、流程長，容易「懶得記」或「忘記記」。</p>
+          </article>
+          <article class="feature-card reveal">
+            <h3>痛點 2：看不懂數據</h3>
+            <p>只有數字或折線圖，缺少解讀與提醒，難以採取行動。</p>
+          </article>
+          <article class="feature-card reveal">
+            <h3>痛點 3：資訊分散</h3>
+            <p>健康、飲食、支出分散在不同工具，難以整合與長期觀察。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ii. 專題特色 -->
+    <section id="features" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>專題特色</h2>
+          <p class="muted">
+            wecare 以「人為本的智慧整合」為核心：整合健康紀錄、AI 食物辨識、AI 營養師、
+            視覺化分析與提醒，並加入任務/簽到等動機設計，讓使用者更願意持續使用。
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card reveal">
+            <div class="card-header">
+              <h3 class="card-title">智慧整合｜一站式管理</h3>
+              <p class="card-desc">血糖／血壓／體重／飲食／支出</p>
+            </div>
+            <div class="card-content">
+              <ul class="bullets">
+                <li>健康數據與飲食、記帳同步管理</li>
+                <li>減少多App切換，降低使用阻力</li>
+                <li>長期趨勢更完整，利於回診或自我追蹤</li>
+              </ul>
+              <a class="text-link" href="Pages/system01.html">看介面輪播 →</a>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-header">
+              <h3 class="card-title">AI 驅動｜辨識＋建議</h3>
+              <p class="card-desc">拍照辨識餐點、生成生活化建議</p>
+            </div>
+            <div class="card-content">
+              <ul class="bullets">
+                <li>食物影像辨識：手機一拍即可辨識，降低飲食紀錄門檻</li>
+                <li>AI 營養師：提供個人化建議，並提供快捷問題按鈕，不熟悉3C的族群也能輕鬆上手</li>
+                <li>提示工程控管提示詞，降低AI幻覺問題</li>
+              </ul>
+              <a class="text-link" href="Pages/system02.html">看食物辨識頁 →</a>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-header">
+              <h3 class="card-title">視覺化與警訊｜讓數據說話</h3>
+              <p class="card-desc">趨勢圖＋異常標示</p>
+            </div>
+            <div class="card-content">
+              <ul class="bullets">
+                <li>趨勢圖幫助快速掌握變化</li>
+                <li>異常值標示與警示提醒，提早注意風險</li>
+                <li>可作為行為調整的依據</li>
+              </ul>
+              <a class="text-link" href="Pages/system01.html#analytics">看分析展示 →</a>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-header">
+              <h3 class="card-title">動機機制｜任務與簽到</h3>
+              <p class="card-desc">正向回饋，提升持續使用率</p>
+            </div>
+            <div class="card-content">
+              <ul class="bullets">
+                <li>每日任務與簽到，建立使用習慣</li>
+                <li>搭配提醒策略，降低「忘記紀錄」</li>
+                <li>讓健康管理能長久持續</li>
+              </ul>
+              <a class="text-link" href="Pages/system01.html#mission">看任務展示 →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- iii. 專題貢獻 -->
+    <section id="contribution" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>專題貢獻</h2>
+        </div>
+
+        <div class="grid-2">
+          <div class="contrib-card reveal">
+            <h3>對學術界</h3>
+            <p>
+              以「提升健康自主管理」為核心，整合 AI 建議、視覺化圖表與警示機制，讓使用者能理解自己的健康趨勢，
+              從被動紀錄走向主動管理，同時展示提示工程（Prompt Engineering）如何用於控管建議一致性與降低風險，
+              作為 AI 在健康情境的實作參考。
+            </p>
+          </div>
+
+          <div class="contrib-card reveal">
+            <h3>對實務界</h3>
+            <p>
+              提供一個低門檻、易上手且具普及性的智慧健康管理雛形：以簡化流程與清楚介面降低紀錄成本，
+              搭配食物辨識與 AI 營養師建議提升使用意願，並導入企業級資安與隱私防護，
+              例如 Firebase App Check（SHA-256）驗證與 Google Cloud IAM 權限控管，確保健康資料傳輸與存取安全。
+            </p>
+          </div>
+        </div>
+
+        
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© B12 wecare｜資管四甲｜畢業專題展示網站</p>
+      
+    </div>
+  </footer>
+</body>
+</html>

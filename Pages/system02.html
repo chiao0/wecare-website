@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>wecare｜食物辨識功能（B12）</title>
+  <link rel="stylesheet" href="../Assets/CSS/style.css" />
+  <script defer src="../Assets/JS/main.js"></script>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../index.html" aria-label="回首頁">
+        <span class="brand-mark" aria-hidden="true">w</span>
+        <span class="brand-text">
+          <span class="brand-title">wecare</span>
+          <span class="brand-sub">攜手科技 守護健康｜B12</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="開啟選單" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" data-nav>
+        <a class="nav-link" href="../index.html">專題簡介</a>
+        <a class="nav-link" href="team.html">組員資料</a>
+
+        <div class="nav-dropdown" data-dropdown>
+          <button class="nav-link nav-dropbtn is-active" type="button" aria-haspopup="true" aria-expanded="false" data-dropdown-btn>
+            專題系統畫面展示與說明
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+          <div class="nav-dropmenu" role="menu" aria-label="系統頁面">
+            <a role="menuitem" class="nav-dropitem" href="system01.html">系統介面展示與影片</a>
+            <a role="menuitem" class="nav-dropitem" href="system02.html">食物辨識功能</a>
+            <a role="menuitem" class="nav-dropitem" href="system03.html">AI 營養師功能</a>
+          </div>
+        </div>
+
+        <a class="nav-link nav-cta" href="system03.html">看 AI 營養師</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>食物辨識功能</h2>
+          <p class="muted">
+            目的：用「拍照」降低飲食紀錄門檻，讓使用者更願意記錄，並把結果轉成熱量估算，作為後續 AI 建議的基礎。
+          </p>
+        </div>
+
+        <div class="video-grid">
+          <div class="video-card reveal">
+            <div class="shorts-embed">
+              <iframe 
+              src="https://www.youtube.com/embed/GsV4Bqsenas?si=JTTo-3Dv0D4gqh8Q" 
+              title="YouTube video player" 
+              frameborder="0" 
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+              </iframe>
+            </div>
+            
+          </div>
+
+          <div class="video-card reveal">
+            <div class="pad">
+              <h3>為什麼要做食物辨識？</h3>
+              <p>在使用者回饋中，我們發現「飲食紀錄麻煩」是最常被提到的放棄原因之一，
+                多數使用者不清楚餐點熱量，也不願意手動查資料或逐項輸入。
+                wecare 透過「拍照即記錄」的方式，大幅降低紀錄門檻，
+                讓使用者在外食情境下，也能輕鬆留下飲食資料，作為後續健康分析與 AI 建議的重要基礎。
+              </p>
+              
+              <h3>流程說明</h3>
+              <ul class="bullets">
+                <li>使用者拍照/上傳餐點照片</li>
+                <li>系統辨識食物類型並估算熱量資訊</li>
+                <li>結果回寫成飲食紀錄，降低手動輸入</li>
+                <li>後續可串接 AI 營養師生成建議</li>
+              </ul>
+              
+              <h3>技術實作說明</h3>
+              <p>使用者上傳餐點照片後，影像會先儲存於 Firebase Storage，
+                再由部署於 Cloud Run 的 Python 後端進行食物分類與熱量估算，
+                最終將結果寫入 Firestore，成為可追蹤的飲食紀錄資料。</p>
+          
+              
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© B12 wecare｜食物辨識功能</p>
+    </div>
+  </footer>
+</body>
+</html>
